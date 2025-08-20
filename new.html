@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>طلب إضافة خدمة</title>
+  <link rel="stylesheet" href="new.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="image/calendar (1).png" alt="شعار الموقع" />
+      <p>احجزلي</p>
+    </div>
+    <nav class="menu">
+      <a href="user.html" class="home-button">العودة</a>
+    </nav>
+  </header>
+  <div class="suggest-form-container">
+    <h2>اقترح خدمة جديدة</h2>
+    
+    <div class="content-wrapper">
+      <img src="image/_9f1ff1dd-da76-46cf-baae-7c0bf888ba1c.jpg" alt="صورة توضيحية">
+
+      <form action="submit_suggestion.php" method="post">
+        <label for="userName">اسمك:</label>
+        <input type="text" id="userName" name="userName" required>
+
+        <label for="userEmail">بريدك الإلكتروني:</label>
+        <input type="email" id="userEmail" name="userEmail" required>
+
+        <label for="serviceTitle">عنوان الخدمة المقترحة:</label>
+        <input type="text" id="serviceTitle" name="serviceTitle" required>
+
+        <label for="serviceDetails">تفاصيل الخدمة:</label>
+        <textarea id="serviceDetails" name="serviceDetails" rows="4" required placeholder="اشرح نوع الخدمة، ولماذا تحتاجها..."></textarea>
+
+        <button type="submit">إرسال الاقتراح</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

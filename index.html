@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>احجزلي</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="keywords" content="مواعيد، أطباء، مهندسين، حجز، منصة، ويب" />
+  <meta name="description" content="موقع لحجز المواعيد مع الأطباء والمهندسين بسهولة." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="body1">
+
+    <header>
+  <div class="logo">
+    <p>احجزلي</p>
+    <img src="image/calendar (1).png" alt="شعار احجزلي" />
+  </div>
+
+  <div class="menu-toggle" id="menuToggle">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <div class="menu" id="navMenu">
+    <a href="#" class="active">الرئيسية</a>
+    <a href="#faq">الأسئلة المتكررة</a>
+    <a href="#welcome-section"> تسجيل دخول</a>
+    <a href="#conect">تواصل معنا</a>
+  </div>
+</header>
+
+    <div class="vid">
+      <video src="image/Untitled design.mp4" autoplay muted loop>
+      </video>
+    </div>
+
+    <div class="info">
+      <div class="info-box">
+        <h1>احجز موعدك بكل سهولة</h1>
+        <p>مرحبًا بك في منصتنا لحجز المواعيد!<br />
+        نحن نسهّل عليك التواصل مع الخبراء في مختلف المجالات
+        فقط اختر الخدمة، الوقت المناسب، وابدأ الحجز خلال أقل من دقيقة!<br />
+        🌟 تجربة مرنة – خدمة موثوقة – حجز مضمون
+        </p>
+      </div>
+      <button class="btn"><a href="#welcome-section">تسجيل دخول </a></button>
+    </div>
+  </div>
+
+  <div class="body2">
+    <div class="begin">
+      <h1>الخدمات التي نقوم بتقديمها<br />
+        <span>يمكنك تسجيل الدخول و الاستفادة منها</span>
+      </h1>
+    </div>
+    <div class="scroll-wrapper">
+      <div class="boxs">
+          <div class="b1">
+            <h1>عامل</h1><img src="image/عامل.jpg" alt="وكيل" />
+          </div>
+          <div class="b1">
+            <h1>طبيب</h1><img src="image/دكتور.jpeg" alt="طبيب" />
+          </div>
+          <div class="b1">
+            <h1>مهندس</h1><img src="image/مهندس.jpg" alt="مهندس" />
+          </div>
+     
+          <div class="b1">
+            <h1>معلم</h1><img src="image/استاذ.jpg" alt="مدرس" />
+          </div>
+  
+          <div class="b1">
+            <h1>طباخ</h1><img src="image/طباخ.jpg" alt="chef" />
+          </div>
+        
+          <div class="b1">
+            <h1>مصور</h1><img src="image/مصور.jpg" alt="مصور" />
+          </div>
+    
+          <div class="b2">
+            <h1>Add New</h1><img src="image/تنزيل.jpg" alt="خدمات أخرى" />
+          </div>
+        
+
+      </div>
+    </div>
+  </div>
+
+ <section class="welcome-section" id="welcome-section">
+  <h1>سجل دخولك الآن </h1>
+  <p> احصل على امتياز خاص مع تسجيل دخولك الحصرى الكامل و خصومات رائعة . </p>
+
+  <ul class="benefits-list">
+    <li>✔ خصم 30% على الخدمات المميزة</li>
+    <li>✔ باقات مخصصة للمستفيدين</li>
+    <li>✔ جودة عالية في الخدمة</li>
+    <li>✔ بدون حدود للاستفادة</li>
+  </ul>
+</section>
+<div class="auth-section">
+  <!-- بداية واجهة اختيار نوع المستخدم -->
+  <div id="start-view" class="start-view">
+    <div class="option" id="provider-option">
+      <img src="image/share.png" alt="مزود خدمة" />
+      <h2>تريد تنظيم مواعيد مع العملاء ؟</h2>
+      <button id="providerBtn" type="button">سجل دخولك</button>
+    </div>
+    <div class="option" id="user-option">
+      <img src="image/user.png" alt="مستخدم" />
+      <h2>تريد حجز موعد؟</h2>
+      <button id="userBtn" type="button">سجل دخولك</button>
+    </div>
+  </div>
+
+  <!-- ✅ واجهة مزود الخدمة -->
+  <div id="provider-auth" class="auth-container hidden">
+    <!-- نموذج تسجيل الدخول -->
+    <form id="provider-login-form" class="auth-form">
+      <button type="button" class="back-arrow" onclick="goBackToStart()">
+        <i class="fas fa-arrow-right"></i> رجوع
+      </button>
+
+      <h3>تسجيل الدخول</h3>
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <button type="submit">تسجيل الدخول</button>
+      <p class="toggle-text">ليس لديك حساب؟ <a href="#" id="showProviderRegister" onclick="event.preventDefault()">سجّل الآن</a></p>
+    </form>
+
+    <!-- نموذج إنشاء الحساب -->
+    <form id="provider-register-form" class="auth-form hidden">
+      <button type="button" class="back-arrow" onclick="goBackToStart()">
+        <i class="fas fa-arrow-right"></i> رجوع
+      </button>
+
+      <h3>إنشاء حساب جديد</h3>
+      <input type="text" placeholder="الاسم الكامل" required />
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <input type="text" placeholder="رقم الهاتف +218" />
+      <input type="text" placeholder="موقعك " />
+
+      <label for="serviceType">نوع الخدمة:</label>
+      <select id="serviceType" name="serviceType" required>
+        <option value="" disabled selected>اختر نوع الخدمة</option>
+        <option value="دكتور">دكتور</option>
+        <option value="مهندس">مهندس</option>
+        <option value="عامل">عامل</option>
+        <option value="أستاذ">أستاذ</option>
+        <option value="محامي">محامي</option>
+        <option value="مصور">مصور</option>
+        <option value="أخرى">أخرى</option>
+      </select>
+
+      <input type="text" placeholder="مكان العمل " />
+      <input class="time" type="text" placeholder="أيام العمل " />
+      <input type="text" placeholder="مواعيد العمل " />
+      <textarea id="otherDescription" name="otherDescription" placeholder="وصف نوع الخدمة الأخرى" class="hidden"></textarea>
+
+      <button type="submit">إنشاء الحساب</button>
+      <p class="toggle-text">لديك حساب؟ <a href="#" id="showProviderLogin" onclick="event.preventDefault()">تسجيل الدخول</a></p>
+    </form>
+  </div>
+
+  <!-- ✅ واجهة المستخدم العادي -->
+  <div id="user-auth" class="auth-container hidden">
+    <!-- تسجيل الدخول -->
+    <form id="user-login-form" class="auth-form">
+      <button type="button" class="back-arrow" onclick="goBackToStart()">
+        <i class="fas fa-arrow-right"></i> رجوع
+      </button>
+
+      <h3>تسجيل الدخول</h3>
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <button type="submit" id="userLoginBtn">تسجيل الدخول</button>
+      <p class="toggle-text">ليس لديك حساب؟ <a href="#" id="showUserRegister" onclick="event.preventDefault()">سجّل الآن</a></p>
+    </form>
+
+    <!-- إنشاء حساب -->
+    <form id="user-register-form" class="auth-form hidden">
+      <button type="button" class="back-arrow" onclick="goBackToStart()">
+        <i class="fas fa-arrow-right"></i> رجوع
+      </button>
+
+      <h3>إنشاء حساب جديد</h3>
+      <input type="text" placeholder="الاسم الكامل" required />
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <input type="text" placeholder="رقم الهاتف +218" required />
+
+      <button type="submit">إنشاء الحساب</button>
+      <p class="toggle-text">لديك حساب؟ <a href="#" id="showUserLogin" onclick="event.preventDefault()">تسجيل الدخول</a></p>
+    </form>
+  </div>
+</div>
+
+
+  <div class="body3">
+    <div class="FAQ" id="faq">
+      <div class="faq-container">
+        <h1>الأسئلة المتكررة</h1>
+
+        <div class="faq">
+          <h3>ما هو موقع "احجزلي"؟</h3>
+          <p>هو منصة إلكترونية تساعدك على حجز مواعيد بسهولة مع مختصين مثل الأطباء، المهندسين، الأساتذة، أو مقدمي الخدمات
+            المختلفة.</p>
+        </div>
+
+        <div class="faq">
+          <h3>كيف أقوم بحجز موعد؟</h3>
+          <p> سجل دخولك,اختر نوع الخدمة، ثم المختص، ثم الوقت المناسب من الجدول، واضغط "احجز الآن".</p>
+        </div>
+
+        <div class="faq">
+          <h3>هل أحتاج إلى تسجيل حساب؟</h3>
+          <p>نعم، التسجيل مطلوب لتتمكن من الحجز ومتابعة مواعيدك.</p>
+        </div>
+
+        <div class="faq">
+          <h3>هل الخدمة مجانية؟</h3>
+          <p>استخدام المنصة مجاني. رسوم الخدمة تعتمد على المختص أو مزود الخدمة.</p>
+        </div>
+
+        <div class="faq">
+          <h3>هل يمكنني تعديل أو إلغاء موعد؟</h3>
+          <p>نعم، يمكنك ذلك من خلال صفحة "مواعيدي" قبل موعد الحجز بوقت كافٍ.</p>
+        </div>
+
+        <div class="faq">
+          <h3>ما أنواع الخدمات المتوفرة؟</h3>
+          <p>طبية، هندسية، تعليمية، تقنية، إرشادية وغيرها من المجالات.</p>
+        </div>
+
+        <div class="faq">
+          <h3> ماذا أفعل في حالة لم أجد الخدمة المطلوبة</h3>
+          <p> اختر Add New و اخبرنا عن الخدمة و سنقوم بإذن الله بإضافتها</p>
+        </div>
+
+        <div class="faq">
+          <h3>واجهت مشكلة، ماذا أفعل؟</h3>
+          <p>يرجى التواصل معنا عبر صفحة "اتصل بنا" وسنساعدك في أقرب وقت.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-container" id="conect">
+      <div class="contact-form">
+        <h2>تواصل معنا</h2>
+        <p>إذا كان لديك أي استفسار أو تحتاج إلى المساعدة، لا تتردد في التواصل معنا عبر النموذج التالي</p>
+
+        <input type="text" placeholder="الإسم.." required />
+        <input type="email" placeholder="البريد الإلكتروني" required />
+        <textarea placeholder="الرسالة" required></textarea>
+        <button type="submit">إرسال</button>
+      </div>
+
+      <div class="contact-info">
+        <h3>موقعنا على الخريطة</h3>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0220137999336!2d144.96328051531623!3d-37.8162189797517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f1f3d2c1%3A0x5045675218ce6e0!2zTWVsYm91cm5lIFZJQywgTmlnaHRzYnJpZGdlLCBBdXN0cmFsaWE!5e0!3m2!1sen!2sau!4v1622644208990!5m2!1sen!2sau"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="100%" height="250" style="border:0;"
+          allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+
+        <p><i class="fas fa-clock"></i> من السبت إلى الخميس من الساعة 8 صباحًا حتى 5 مساءً</p>
+        <p><i class="fas fa-phone"></i> +218-925487145</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>جميع الحقوق محفوظة @ 2025 </p>
+    <div class="social-icons">
+      <a href="https://facebook.com/" target="_blank" aria-label="Facebook" rel="noopener noreferrer">
+         <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook" width="24" height="24">
+      </a>
+      <a href="https://twitter.com/" target="_blank" aria-label="Twitter" rel="noopener noreferrer">
+        <img src="https://cdn-icons-png.flaticon.com/24/733/733579.png" alt="Twitter">
+      </a>
+      <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram" rel="noopener noreferrer">
+        <img src="https://cdn-icons-png.flaticon.com/24/733/733558.png" alt="Instagram">
+      </a>
+      <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn" rel="noopener noreferrer">
+        <img src="https://cdn-icons-png.flaticon.com/24/733/733561.png" alt="LinkedIn">
+      </a>
+    </div>
+  </footer>
+<script>
+  // 🟢 عناصر عرض النماذج
+  const startView = document.getElementById('start-view');
+  const providerAuth = document.getElementById('provider-auth');
+  const userAuth = document.getElementById('user-auth');
+
+  // 🟢 أزرار اختيار نوع المستخدم
+  const providerBtn = document.getElementById('providerBtn');
+  const userBtn = document.getElementById('userBtn');
+
+  // 🟢 روابط التبديل بين تسجيل/دخول
+  const showProviderRegister = document.getElementById('showProviderRegister');
+  const showProviderLogin = document.getElementById('showProviderLogin');
+  const showUserRegister = document.getElementById('showUserRegister');
+  const showUserLogin = document.getElementById('showUserLogin');
+
+  // 🟢 النماذج
+  const providerLoginForm = document.getElementById('provider-login-form');
+  const providerRegisterForm = document.getElementById('provider-register-form');
+  const userLoginForm = document.getElementById('user-login-form');
+  const userRegisterForm = document.getElementById('user-register-form');
+
+  // 🟢 عناصر خاصة بخيار "أخرى" في نوع الخدمة
+  const serviceSelect = document.getElementById("serviceType");
+  const otherDescription = document.getElementById("otherDescription");
+
+  // 🟢 وظيفة إظهار / إخفاء واجهات
+  function showSection(sectionToShow) {
+    // أخفي الكل أولاً
+    startView.classList.add('hidden');
+    providerAuth.classList.add('hidden');
+    userAuth.classList.add('hidden');
+
+    // أظهر القسم المطلوب
+    sectionToShow.classList.remove('hidden');
+  }
+
+  // ⬅️ وظيفة الرجوع للواجهة الرئيسية
+  function goBackToStart() {
+    // أخفي النماذج وأظهر الواجهة الرئيسية
+    providerAuth.classList.add("hidden");
+    userAuth.classList.add("hidden");
+    startView.classList.remove("hidden");
+
+    // إعادة تعيين النماذج إلى حالة تسجيل الدخول بشكل افتراضي
+    providerLoginForm.classList.remove('hidden');
+    providerRegisterForm.classList.add('hidden');
+    userLoginForm.classList.remove('hidden');
+    userRegisterForm.classList.add('hidden');
+  }
+
+  // ربط زر الرجوع في كل النماذج
+  document.querySelectorAll('.back-arrow').forEach(button => {
+    button.addEventListener('click', goBackToStart);
+  });
+
+  // 🟢 أزرار اختيار نوع المستخدم
+  providerBtn.addEventListener('click', () => {
+    showSection(providerAuth);
+    // عرض نموذج تسجيل الدخول لمزود الخدمة فقط
+    providerLoginForm.classList.remove('hidden');
+    providerRegisterForm.classList.add('hidden');
+  });
+
+  userBtn.addEventListener('click', () => {
+    showSection(userAuth);
+    // عرض نموذج تسجيل الدخول للمستخدم فقط
+    userLoginForm.classList.remove('hidden');
+    userRegisterForm.classList.add('hidden');
+  });
+
+  // 🔁 التبديل بين تسجيل ودخول لمزود الخدمة
+  showProviderRegister.addEventListener('click', e => {
+    e.preventDefault();
+    providerLoginForm.classList.add('hidden');
+    providerRegisterForm.classList.remove('hidden');
+  });
+
+  showProviderLogin.addEventListener('click', e => {
+    e.preventDefault();
+    providerRegisterForm.classList.add('hidden');
+    providerLoginForm.classList.remove('hidden');
+  });
+
+  // 🔁 التبديل بين تسجيل ودخول لمستخدم الخدمة
+  showUserRegister.addEventListener('click', e => {
+    e.preventDefault();
+    userLoginForm.classList.add('hidden');
+    userRegisterForm.classList.remove('hidden');
+  });
+
+  showUserLogin.addEventListener('click', e => {
+    e.preventDefault();
+    userRegisterForm.classList.add('hidden');
+    userLoginForm.classList.remove('hidden');
+  });
+
+  // 🟢 إظهار textarea عند اختيار "أخرى" في نوع الخدمة
+  if (serviceSelect) {
+    serviceSelect.addEventListener("change", () => {
+      if (serviceSelect.value === "أخرى") {
+        otherDescription.classList.remove("hidden");
+      } else {
+        otherDescription.classList.add("hidden");
+        otherDescription.value = "";
+      }
+    });
+  }
+
+  // 🟢 معالجات إرسال النماذج مع توجيه وهمي + تحريك الشاشة للأعلى بسلاسة
+  function handleFormSubmit(form, redirectURL) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setTimeout(() => {
+        window.location.href = redirectURL;
+      }, 500);
+    });
+  }
+
+  handleFormSubmit(providerLoginForm, 'profileprovider.html');
+  handleFormSubmit(providerRegisterForm, 'profileprovider.html');
+  handleFormSubmit(userLoginForm, 'user.html');
+  // يمكن تعديل أو إضافة توجيه لـ userRegisterForm حسب الحاجة
+  handleFormSubmit(userRegisterForm, 'user.html');
+
+  // 🔍 وظيفة البحث داخل قائمة (اختياري - لو عندك في الصفحة)
+  const input = document.getElementById('searchInput');
+  const items = document.querySelectorAll('#resultsList li');
+
+  if (input) {
+    input.addEventListener('keyup', function () {
+      const searchText = this.value.toLowerCase();
+      items.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        item.classList.toggle('hidden', !text.includes(searchText));
+      });
+    });
+  }
+
+  // ✅ منيو جانبي (هامبرغر) - إذا موجود في الصفحة
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.getElementById('menuToggle');
+    const menu = document.getElementById('navMenu');
+
+    if (toggle && menu) {
+      toggle.addEventListener('click', () => {
+        menu.classList.toggle('show');
+      });
+
+      const navLinks = document.querySelectorAll('#navMenu a');
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          menu.classList.remove('show');
+        });
+      });
+    }
+  });
+</script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نموذج التسجيل</title>
+  <link rel="stylesheet" href="provider.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="image/calendar (1).png" alt="شعار الموقع" />
+      <p>احجزلي</p>
+    </div>
+    <nav class="menu">
+      <a href="user.html" class="home-button">العودة</a>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="form-section">
+
+      <input type="radio" name="role" id="register">
+      <input type="radio" name="role" id="login" checked>
+
+      <div class="role-select">
+        <label for="register">تسجيل</label>
+        <label for="login">تسجيل دخول</label>
+      </div>
+
+      <div class="forms">
+        <form id="registerform">
+          <input type="text" placeholder="اسمك بالكامل" class="input" />
+          <input type="email" placeholder="الإيميل الإلكتروني" class="input" />
+          <input type="text" placeholder="التخصص" class="input" />
+          <input type="text" placeholder="مكان العمل" class="input" />
+          <input type="password" name="" id="" placeholder="كلمة المرور" class="input">
+          <input type="text" placeholder="مواعيد العمل" class="input" />
+          <div class="row">
+            <select class="input">
+              <option>الدولة</option>
+              <option value="">ليبيا</option>
+              <option>اخرى</option>
+            </select>
+            <select class="input">
+              <option>المدينة</option>طرابلس<option>بنغازي</option>
+              <option>الزاوية</option>
+            </select>
+          </div>
+          <input type="text" placeholder="رقم الهاتف" class="input" />
+          <label class="checkbox">
+            <input type="checkbox" /> أوافق على <a href="#">سياسة الخصوصية</a>
+          </label>
+          <a href="profileprovider.html" class="btn">
+          سجل</a>
+        </form>
+        <form id="loginForm">
+          <input type="email" placeholder="الإيميل الإلكتروني" class="input" />
+          <input type="password" name="" id="" placeholder="كلمة المرور" class="input">
+ <a href="profileprovider.html" class="btn">ابدأ</a>
+        </form>
+      </div>
+    </div>
+
+    <!-- Right Section: Image -->
+    <div class="image-section">
+      <img src="image/9727444.png" alt="صورة توضيحية" />
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <p>نحن هنا لتقديم الخدمات على أكمل وجه</p>
+    </div>
+    <div class="footer-bottom">
+      <p>جميع الحقوق محفوظة &copy; احجزلي 2025</p>
+    </div>
+  </footer>
+</body>
+
+</html>

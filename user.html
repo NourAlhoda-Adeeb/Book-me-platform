@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset='utf-8'>
+  <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+  <title>منصة احجزلي</title>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+ <link rel='stylesheet' type='text/css' href='user.css'>
+</head>
+
+<body>
+ <header>
+    <div class="logo">
+      <p>احجزلي</p>
+      <img src="image/calendar (1).png" alt="شعار احجزلي" />
+    </div>
+
+    <div class="menu">
+      <a href="#" class="active">الرئيسية</a>
+      <a href="profile.html" >صفحتي الشخصية</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>صفحتي الشخصية</h2>
+      <p>يمكنك التعديل في معلوماتك و الاطلاع على مواعيدك القادمة</p>
+      <div class="pic1">
+        <a href="profile.html"> <button></button>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>مواعيدك</h2>
+      <p>اطلع على مواعيدك التالية</p>
+      <div class="pic2">
+        <a href="profile.html#appointment-table"><button></button></a>
+      </div>
+    </div>
+
+    <div class="body1">
+      <div class="content">
+
+        <h1 class="main-title">لقد تحصلت على خصم يصل الي 30% من قيمة الحجز </h1>
+        <p class="sub-text">يمكنك البحث عن الخدمة التي تريدها</p>
+
+        <div class="search-container">
+          <h1>ابحث عن خدمة</h1>
+          <input type="text" id="searchInput" placeholder="ابحث عن دكتور، مهندس، عامل..." onkeyup="filterCards()" />
+        </div>
+
+        <div class="boxs">
+
+          <a href="doctor.html">
+            <div class="box" data-keywords="دكتور طبيب صحة">
+              <h1>Doctor</h1>
+              <img src="image/دكتور.jpeg" alt="طبيب" />
+            </div>
+          </a>
+
+          <a href="eng.html">
+            <div class="box" data-keywords="مهندس هندسة تصميم">
+              <h1>Engineer</h1>
+              <img src="image/مهندس.jpg" alt="مهندس" />
+            </div>
+          </a>
+
+          <a href="agent.html">
+            <div class="box" data-keywords="عامل صيانة تنظيف">
+              <h1>Agent</h1>
+              <img src="image/عامل.jpg" alt="عامل" />
+            </div>
+          </a>
+
+          <a href="teacher.html">
+            <div class="box" data-keywords="معلم تدريس تعليم">
+              <h1>Teacher</h1>
+              <img src="image/استاذ.jpg" alt="معلم" />
+            </div>
+          </a>
+
+          <a href="chef.html">
+            <div class="box" data-keywords="طباخ طبخ ">
+              <h1>Chef</h1>
+              <img src="image/طباخ.jpg" alt="طباخ" />
+            </div>
+          </a>
+
+          <a href="photo.html">
+            <div class="box" data-keywords="مصور  صور">
+              <h1>Photographer</h1>
+              <img src="image/مصور.jpg" alt="مصور" />
+            </div>
+          </a>
+
+          <a href="new.html">
+            <div class="box" data-keywords="  اخرى أخرى">
+              <h1>Other</h1>
+              <img src="image/تنزيل.jpg" alt="خدمات أخرى" />
+            </div>
+          </a>
+
+        </div> 
+
+      </div> 
+        <div class="video-container">
+          <h1>فيديو توضيحي لعملية الحجز</h1>
+    <video src="image/Your paragraph text (1).mp4"autoplay muted loop></video>
+  </div>
+    </div> 
+
+  <footer>
+    <div class="footer-content">
+      <p>نحن هنا لتقديم الخدمات على أكمل وجه</p>
+    </div>
+    <div class="footer-bottom">
+      <p>جميع الحقوق محفوظة &copy; احجزلي 2025</p>
+    </div>
+  </footer>
+<script>
+  function filterCards() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const cards = document.querySelectorAll(".box");
+    let firstMatch = null;
+
+    if (input.trim() === "") {
+      cards.forEach(card => card.classList.remove("dimmed"));
+      return;
+    }
+
+    cards.forEach(card => {
+      const keywords = card.getAttribute("data-keywords").toLowerCase();
+      if (keywords.includes(input)) {
+        card.classList.remove("dimmed");
+
+        // حفظ أول نتيجة مطابقة
+        if (!firstMatch) {
+          firstMatch = card;
+        }
+      } else {
+        card.classList.add("dimmed");
+      }
+    });
+
+    // النزول لأول بطاقة مطابقة
+    if (firstMatch) {
+      firstMatch.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
+</script>
+
+
+
+</body>
+
+</html>

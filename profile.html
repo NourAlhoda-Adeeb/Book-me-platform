@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset='utf-8'>
+  <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+  <title>منصة احجزلي</title>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <link rel='stylesheet' type='text/css' media='screen' href='profile.css'>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <p>احجزلي</p>
+      <img src="image/calendar (1).png" alt="شعار احجزلي" />
+    </div>
+
+    <div class="menu">
+      <a href="user.html">الرئيسية</a>
+      <a href="#" class="active">صفحتي الشخصية</a>
+    </div>
+  </header>
+
+  <div class="profile-container">
+    <div class="profile-image">
+      <img src="image/user.png" alt="الصورة الشخصية">
+      <button class="upload-btn">📷 إضافة / تغيير الصورة</button>
+    </div>
+
+    <div class="user-info">
+      <h1>👤 الملف الشخصي</h1>
+      <p><strong>الاسم:</strong> <span id="name">أحمد علي</span></p>
+      <p><strong>البريد الإلكتروني:</strong> <span id="email">ahmed@example.com</span></p>
+      <p><strong>رقم الهاتف:</strong> <span id="phone">0912345678</span></p>
+    </div>
+
+    <div class="profile-actions">
+      <button class="edit-btn">✏️ تعديل البيانات</button>
+      <button class="logout-btn">🔓 تسجيل الخروج</button>
+    </div>
+  </div>
+
+  <!-- نافذة تعديل البيانات -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <h2>تعديل البيانات</h2>
+      <input type="text" id="editName" placeholder="الاسم الكامل"><br><br>
+      <input type="email" id="editEmail" placeholder="البريد الإلكتروني"><br><br>
+      <input type="text" id="editPhone" placeholder="رقم الهاتف"><br><br>
+      <div class="modal-buttons">
+        <button id="saveEdit" class="yes-btn">💾 حفظ</button>
+        <button class="no-btn" onclick="closeModal('editModal')">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة تسجيل الخروج -->
+  <div id="logoutModal" class="modal">
+    <div class="modal-content">
+      <p>هل أنت متأكد أنك تريد تسجيل الخروج؟</p>
+      <div class="modal-buttons">
+        <button id="confirmLogout" class="yes-btn">نعم</button>
+        <button class="no-btn" onclick="closeModal('logoutModal')">لا</button>
+      </div>
+    </div>
+  </div>
+  <table class="appointment-table" id="appointment-table">
+    <thead>
+      <tr>
+        <th>اسم مقدم الخدمة</th>
+        <th>نوع الخدمة</th>
+        <th>التاريخ</th>
+        <th>الوقت</th>
+        <th>المكان</th>
+        <th>الحالة</th>
+        <th>ملاحظات</th>
+        <th>إجراء</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>د. سامي</td>
+        <td>طبيب أسنان</td>
+        <td>2025-07-10</td>
+        <td>04:30 مساءً</td>
+        <td>عيادة الأمل</td>
+        <td style="color: green;">مؤكد</td>
+        <td>يرجى الحضور قبل الموعد بـ10 دقائق</td>
+        <td><button class="cancel-btn">إلغاء</button></td>
+      </tr>
+      <tr>
+        <td>م. طارق</td>
+        <td>انشاءات</td>
+        <td>2025-07-12</td>
+        <td>11:00 صباحاً</td>
+        <td>أونلاين (Zoom)</td>
+        <td style="color:green;"> مؤكد</td>
+        <td>أرسل رابط الجلسة قبل الموعد</td>
+        <td><button class="cancel-btn">إلغاء</button></td>
+      </tr>
+      <!-- المزيد من الصفوف -->
+    </tbody>
+  </table>
+  <footer>final web 2025</footer>
+  <script>
+    window.onload = function () {
+      const editBtn = document.querySelector('.edit-btn');
+      const logoutBtn = document.querySelector('.logout-btn');
+      const editModal = document.getElementById('editModal');
+      const logoutModal = document.getElementById('logoutModal');
+      const saveEditBtn = document.getElementById('saveEdit');
+      const confirmLogoutBtn = document.getElementById('confirmLogout');
+
+      function closeModal(modalId) {
+        document.getElementById(modalId).style.display = 'none';
+      }
+
+      editBtn.addEventListener('click', () => {
+        document.getElementById('editName').value = document.getElementById('name').textContent;
+        document.getElementById('editEmail').value = document.getElementById('email').textContent;
+        document.getElementById('editPhone').value = document.getElementById('phone').textContent;
+        editModal.style.display = 'block';
+      });
+
+      saveEditBtn.addEventListener('click', () => {
+        document.getElementById('name').textContent = document.getElementById('editName').value;
+        document.getElementById('email').textContent = document.getElementById('editEmail').value;
+        document.getElementById('phone').textContent = document.getElementById('editPhone').value;
+        closeModal('editModal');
+      });
+
+      logoutBtn.addEventListener('click', () => {
+        logoutModal.style.display = 'block';
+      });
+
+      confirmLogoutBtn.addEventListener('click', () => {
+        window.location.href = 'index.html';
+      });
+
+      document.querySelectorAll('.no-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const modal = e.target.closest('.modal');
+          modal.style.display = 'none';
+        });
+      });
+
+      window.addEventListener('click', (e) => {
+        if (e.target === editModal) closeModal('editModal');
+        if (e.target === logoutModal) closeModal('logoutModal');
+      });
+
+      // ✅ حذف صف الموعد عند الضغط على زر "إلغاء"
+      document.querySelectorAll('.cancel-btn').forEach(button => {
+        button.addEventListener('click', function () {
+          if (confirm("هل أنت متأكد أنك تريد إلغاء هذا الموعد؟")) {
+            this.closest("tr").remove();
+          }
+        });
+      });
+    };
+  </script>
+
+</body>
+
+</html>

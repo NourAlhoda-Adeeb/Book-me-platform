@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <link rel="stylesheet" href="doctor.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تخصصات الأطباء</title>
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="image/calendar (1).png" alt="شعار الموقع" />
+      <p>احجزلي</p>
+    </div>
+    <nav class="menu">
+      <a href="user.html" class="home-button">العودة</a>
+    </nav>
+  </header>
+
+  <div class="search-container">
+    <h1>ابحث عن الطبيب الذي تحتاج مساعدته <br>اتمنى لك الشفاء العاجل</h1>
+    <input type="text" id="searchInput" placeholder="ابحث عن اسنان تقويم باطنة عيون شبكية ..." />
+  </div>
+
+  <div class="specialties-container">
+
+    <!-- قسم الأسنان -->
+    <div class="specialty-card" data-keywords="أسنان   اسنان ">
+      <h2> دكتور أسنان</h2>
+      <div class="doctors-slider">
+
+        <div class="doctor-card" data-keywords="تجميل الأسنان تقويم">
+          <div class="overlay-info">
+            <h3>د. ليلى</h3>
+            <p>خبرة 10 سنوات في تجميل الأسنان</p>
+            <p>مواعيد متاحة: الأحد من 2:00 - 4:00 مساءً، <br>الأربعاء من 8:00 - 10:00 صباحًا</p>
+            <p>عيادة الرياض</p>
+        <a href="booking.html?service=د.ليلى تجميل أسنان &location=عيادة%20الرياض&times=الأحد%202:00-4:00%20مساءً,الأربعاء%208:00-10:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. ليلى<br><small>تقويم وتجميل</small><br>
+          <img src="image/dr2.webp" alt="د. ليلى" />
+        </div>
+
+        <div class="doctor-card" data-keywords="جراحة لثة التهاب نزيف">
+          <div class="overlay-info">
+            <h3>د. سامي</h3>
+            <p>مختص في جراحة اللثة</p>
+           <p>مواعيد متاحة: الاثنين من 4:00 - 6:00 مساءً، <br>الأربعاء من 10:00 - 12:00 صباحًا</p>
+            <p>عيادة الزهور</p>
+            <a href="booking.html?service=د.سامي جراحة لثة &location=عيادة%20الزهور&times=الاثنين%204:00-6:00%20مساءً,الأربعاء%2010:00-12:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. سامي<br><small>جراحة اللثة</small><br>
+          <img src="image/dr3.webp" alt="د. سامي" />
+        </div>
+
+        <div class="doctor-card" data-keywords="زرع أسنان زراعة">
+          <div class="overlay-info">
+            <h3>د. محمد</h3>
+            <p>زراعة الأسنان بتقنيات حديثة</p>
+            <p>مواعيد متاحة: الأحد من 10:00 - 12:00 ظهرًا <br>الثلاثاء من 8:00 - 10:00 صباحًا</p>
+            <p>عيادة السرور</p>
+            <a href="booking.html?service=د.محمد زراعة أسنان &location=عيادة%20السرور&times=الأحد%2010:00-12:00%20ظهرًا,الثلاثاء%208:00-10:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. محمد<br><small>زرع الأسنان</small><br>
+          <img src="image/dr4.webp" alt="د. محمد" />
+        </div>
+
+      </div>
+    </div>
+
+    <!-- قسم باطنة -->
+    <div class="specialty-card" data-keywords="باطنة  ">
+      <h2> دكتور باطنة</h2>
+      <div class="doctors-slider">
+
+        <div class="doctor-card" data-keywords="أمراض مزمنة سكري ضغط">
+          <div class="overlay-info">
+            <h3>د. منى</h3>
+            <p>خبرة في متابعة الأمراض المزمنة</p>
+           <p>مواعيد متاحة: الأحد من 6:00 - 8:00 مساءً، <br>السبت من 8:00 - 10:00 صباحًا</p>
+            <p>مستشفى الخليل</p>
+           <a href="booking.html?service=د.منى أمراض مزمنة &location=مستشفى%20الخليل&times=الأحد%206:00-8:00%20مساءً,السبت%208:00-10:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. منى<br><small>أمراض مزمنة</small><br>
+          <img src="image/do1.webp" alt="د. منى" />
+        </div>
+
+        <div class="doctor-card" data-keywords="كبد الكبد هضمي">
+          <div class="overlay-info">
+            <h3>د. أيمن</h3>
+            <p>اختصاص كبد وجهاز هضمي</p>
+            <p>مواعيد متاحة: الأحد من 2:00 - 4:00 مساءً، <br>الاثنين من 8:00 - 10:00 صباحًا</p>
+            <p>عيادة السندان</p>
+            <a href="booking.html?service=د.أيمن اخصائى كبد و جهاز هضمى &location=عيادة%20السندان&times=الأحد%202:00-4:00%20مساءً,الاثنين%208:00-10:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. أيمن<br><small>أمراض الكبد</small><br>
+          <img src="image/do2.webp" alt="د. أيمن" />
+        </div>
+
+        <div class="doctor-card" data-keywords="جهاز هضمي خبير معدة أمعاء">
+          <div class="overlay-info">
+            <h3>د. سامح عمر</h3>
+            <p>خبير في أمراض الجهاز الهضمي</p>
+            <p>مواعيد متاحة: الأحد من 8:00 - 10:00 مساءً، <br>الأربعاء من 8:00 - 10:00 مساءً</p>
+            <p>مستشفى معيتيقة</p>
+            <a href="booking.html?service=د.سامح%20عمر أمراض الجهاز الهضمى &location=مستشفى%20معيتيقة&times=الأحد%208:00-10:00%20مساءً,الأربعاء%208:00-10:00%20مساءً">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. سامح عمر<br><small>جهاز هضمي</small><br>
+          <img src="image/do3.jpg" alt="د. سامح عمر" />
+        </div>
+
+      </div>
+    </div>
+
+    <!-- قسم العيون -->
+    <div class="specialty-card" data-keywords="عيون نظر  ">
+      <h2> دكتور عيون</h2>
+      <div class="doctors-slider">
+
+        <div class="doctor-card" data-keywords="ليزر تصحيح نظر قصر ليزر نظر">
+          <div class="overlay-info">
+            <h3>د. ريم</h3>
+            <p>تصحيح نظر بالليزر</p>
+            <p>مواعيد متاحة: الخميس من 2:00 - 4:00 مساءً، <br>الاثنين من 8:00 - 10:00 صباحًا</p>
+            <p>مستشفى العيون</p>
+            <a href="booking.html?service=د.ريم ( تصحيح نظر بالليزر)&location=مستشفى%20العيون&times=الخميس%202:00-4:00%20مساءً,الاثنين%208:00-10:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. ريم<br><small>ليزر وتصحيح نظر</small><br>
+          <img src="image/d1.webp" alt="د. ريم" />
+        </div>
+
+        <div class="doctor-card" data-keywords="مياه زرقاء علاج ضغط عين">
+          <div class="overlay-info">
+            <h3>د. طارق</h3>
+            <p>مختص في علاج المياه الزرقاء</p>
+            <p>مواعيد متاحة: الاربعاء من 2:00 - 4:00 مساءً، <br>السبت من 8:00 - 10:00 صباحًا</p>
+            <p>مصحة القبس</p>
+            <a href="booking.html?service=د.طارق مختص في علاج المياه الزرقاء&location=مصحة%20القبس&times=الأربعاء%202:00-4:00%20مساءً,السبت%208:00-10:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. طارق<br><small>مياه زرقاء</small><br>
+          <img src="image/d2.jpg" alt="د. طارق" />
+        </div>
+
+        <div class="doctor-card" data-keywords="شبكية اعتلال  ">
+          <div class="overlay-info">
+            <h3>د. أحمد</h3>
+            <p>أخصائي شبكية واعتلالات</p>
+            <p>مواعيد متاحة: الأحد من 12:00 - 4:00 ظهرًا <br>الأربعاء من 8:00 - 10:00 صباحًا</p>
+            <p>مصحة القبس</p>
+            <a href="booking.html?service=د.أحمد أخصائي شبكية و اعتلالات &location=مصحة%20القبس&times=الأحد%2012:00-4:00%20ظهرًا,الأربعاء%208:00-10:00%20صباحًا">
+  <button class="book-btn">احجز الآن</button>
+</a>
+          </div>
+          د. أحمد<br><small>شبكية</small><br>
+          <img src="image/d3.webp" alt="د. أحمد" />
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <h3>معلومة طبية</h3>
+      <p>شرب 8 أكواب من الماء يومياً يساعد في تحسين وظائف الكلى ويعزز من نضارة البشرة.</p>
+      <p>لا تهمل الفحص الدوري للأسنان كل 6 أشهر للحفاظ على صحة فمك.</p>
+      <p>النوم الجيد لمدة 7-8 ساعات يوميًا يعزز المناعة ويحسن التركيز.</p>
+    </div>
+    <div class="footer-bottom">
+      <p>جميع الحقوق محفوظة &copy; احجزلي 2025</p>
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById('searchInput');
+
+    searchInput.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') {
+        filterCards();
+      }
+    });
+
+    function filterCards() {
+      const input = searchInput.value.toLowerCase().trim();
+      const specialtyCards = document.querySelectorAll(".specialty-card");
+
+      let firstVisibleCard = null;
+
+      if (input === "") {
+        specialtyCards.forEach(section => {
+          section.style.filter = "none";
+          section.style.opacity = "1";
+          section.querySelectorAll(".doctor-card").forEach(card => {
+            card.style.filter = "none";
+            card.style.opacity = "1";
+          });
+        });
+        return;
+      }
+
+      specialtyCards.forEach(section => {
+        const sectionKeywords = section.getAttribute("data-keywords")?.toLowerCase() || "";
+        let sectionHasMatch = false;
+
+        const doctorCards = section.querySelectorAll(".doctor-card");
+
+        doctorCards.forEach(card => {
+          const cardKeywords = card.getAttribute("data-keywords")?.toLowerCase() || "";
+          const combined = sectionKeywords + " " + cardKeywords + " " + card.textContent.toLowerCase();
+
+          if (combined.includes(input)) {
+            card.style.filter = "none";
+            card.style.opacity = "1";
+            sectionHasMatch = true;
+            if (!firstVisibleCard) firstVisibleCard = card;
+          } else {
+            card.style.filter = "grayscale(100%) blur(1px)";
+            card.style.opacity = "0.3";
+          }
+        });
+
+        if (sectionHasMatch) {
+          section.style.filter = "none";
+          section.style.opacity = "1";
+        } else {
+          section.style.filter = "grayscale(100%) blur(1px)";
+          section.style.opacity = "0.2";
+        }
+      });
+
+      if (firstVisibleCard) {
+        firstVisibleCard.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+  </script>
+</body>
+
+</html>

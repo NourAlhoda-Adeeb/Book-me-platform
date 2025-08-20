@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نموذج الحجز</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+  
+  <header>
+    <div class="logo">
+      <img src="image/calendar (1).png" alt="شعار المصور">
+      <p> احجزلي </p>
+    </div>
+    <a href="user.html">العودة</a>
+  </header>
+
+ <div class="container">
+   <div class="booking-form">
+    <h2>تفاصيل الحجز</h2>
+    <form>
+      <label>الاسم الكامل:</label>
+      <input type="text" placeholder="أدخل اسمك الكامل" required>
+
+      <label>رقم الهاتف:</label>
+      <input type="tel" placeholder="09xxxxxxxx" required>
+
+      <label>نوع التخصص:</label>
+      <select id="serviceSelect"   required>
+      </select>
+
+      <label>اختر الوقت من المواعيد المتاحة:</label>
+      <div id="timeOptions">
+      </div>
+
+      <label>مكان العمل:</label>
+      <input type="text" id="locationInput" readonly required>
+
+      <label>اختر التاريخ:</label>
+      <input type="date" required>
+
+      <label> طرق الدفع:</label>
+      <div class="payment-options">
+        <div class="payment-option">
+          <input type="radio" id="pay-online" name="payment" value="online" required>
+          <label for="pay-online">دفع أونلاين</label>
+        </div>
+        <div class="payment-option">
+          <input type="radio" id="pay-onarrival" name="payment" value="on-arrival">
+          <label for="pay-onarrival">دفع عند الوصول</label>
+        </div>
+      </div>
+
+      <label>ملاحظات إضافية:</label>
+      <textarea placeholder="إذا كان لديك أي ملاحظات..."></textarea>
+
+      <button type="submit">تأكيد الحجز</button>
+
+      <div id="booking-alert" class="alert" style="display: none;">
+        تم تأكيد حجزك! لقد تحصلت على خصم في الفاتورة بنسبة 30٪
+      </div>
+
+      <div id="rating" class="rating-section" style="display: none;">
+        <h2>ما رأيك في موقع احجزلي؟</h2>
+        <div class="stars">
+          <i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+    </form>
+  </div>
+ </div>
+<footer>
+    <div class="footer-content">
+      <p>نحن هنا لتوثيق أجمل لحظاتك بعدسة محترفة </p>
+      <p class="copyright">© 2025 احجزلي. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  const params = new URLSearchParams(window.location.search);
+
+  const service = params.get("service");
+  const location = params.get("location");
+  const times = params.get("times");
+
+  const serviceSelect = document.getElementById("serviceSelect");
+  if (service) {
+    serviceSelect.innerHTML = `<option selected>${decodeURIComponent(service)}</option>`;
+  }
+
+  const locationInput = document.getElementById("locationInput");
+  if (location) {
+    locationInput.value = decodeURIComponent(location);
+  }
+
+  const timeContainer = document.getElementById("timeOptions");
+  if (times) {
+    const splitTimes = decodeURIComponent(times).split(",");
+    splitTimes.forEach((slot, index) => {
+      const id = `slot${index}`;
+      const div = document.createElement("div");
+      div.innerHTML = `
+        <input type="radio" id="${id}" name="slot" value="${slot.trim()}" required>
+        <label for="${id}">${slot.trim()}</label>
+      `;
+      timeContainer.appendChild(div);
+    });
+  }
+
+  document.querySelector("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const alertBox = document.getElementById("booking-alert");
+    const ratingBox = document.getElementById("rating");
+
+    alertBox.style.display = "block";
+    setTimeout(() => {
+      alertBox.style.display = "none";
+      ratingBox.style.display = "block";
+    }, 3000);
+  });
+});
+</script>
+
+ 
+
+
+
+</body>
+</html>

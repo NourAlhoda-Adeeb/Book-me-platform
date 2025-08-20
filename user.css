@@ -1,0 +1,337 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  direction: rtl;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  background: #ffffff;
+}header {
+  background: linear-gradient(to left, #ce93d8, #f96999);
+  height: 11vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  color: white;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-direction: row-reverse;
+}
+
+.logo img {
+  height: 55px;
+  width: 55px;
+  border-radius: 50%;
+  background-color: white;
+  padding: 5px;
+}
+
+.logo p {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  flex: 1; /* يخليها تاخذ المساحة بين الشعار والطرف الآخر */
+}
+
+.menu a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.menu a:hover {
+  color: #fce4ec;
+  text-shadow: 1px 1px 2px #333;
+}
+
+.menu a.active {
+  background-color: #ffffff;
+  color: #ba68c8;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.container {
+  width: 100%;
+  min-height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  position: relative;
+  width: 350px;
+  height: 230px;
+  padding: 15px;
+  background: linear-gradient(135deg, #ffffff 0%, #dfb5ca 100%);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(186, 104, 200, 0.4);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.card h2 {
+  z-index: 11;
+  position: absolute;
+  bottom: 15px;
+  right: 30px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+  transition: 0.3s ease;
+}
+
+.card p {
+  z-index: 11;
+  position: absolute;
+  bottom: 60px;
+  right: 30px;
+  width: 200px;
+  color: #fff;
+  opacity: 0;
+  font-size: 14px;
+  text-align: right;
+  transition: 0.3s ease;
+}
+
+.pic1, .pic2, .pic3 {
+  z-index: 12;
+  width: 100%;
+  height: 190px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  filter: grayscale(100%);
+  transition: 0.4s ease;
+  position: relative;
+}
+
+.pic1 { background-image: url('image/user.png'); }
+.pic2 { background-image: url('image/appointment.png'); }
+.pic3 { background-image: url('image/logout.png'); }
+
+button {
+  position: absolute;
+  right: 20px;
+  bottom: 10px;
+  width: 30px;
+  height: 30px;
+  background-color: #5e545e;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 0 4px 8px rgba(236, 64, 122, 0.4);
+}
+
+.card:hover button {
+  transform: scale(16.5);
+  opacity: 0.4;
+}
+
+.card:hover h2 {
+  opacity: 0;
+  transform: translateY(-5px);
+}
+
+.card:hover p {
+  opacity: 1;
+  z-index: 15;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  transform: translateY(-5px);
+  transition: 0.4s ease;
+}
+
+.card:hover .pic1,
+.card:hover .pic2,
+.card:hover .pic3 {
+  filter: grayscale(0%);
+}
+
+/* 🟪 جسم الصفحة */
+.body1 {
+  padding: 40px 20px;
+  background: linear-gradient(to left, #fb95d7, #fbfbfb);
+  text-align: center;
+}
+
+.body1 .content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main-title {
+  font-size: 28px;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.sub-text {
+  font-size: 16px;
+  color: #181818;
+  margin-bottom: 30px;
+}
+
+.search-container {
+  background: linear-gradient(to left, #f8bbd0, #e1bee7);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin: 30px auto 50px auto; /* خلي فيه مسافة أسفل */
+  width: 90%;
+  max-width: 600px;
+}
+
+
+.search-container h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #6a1b9a;
+  font-weight: bold;
+}
+
+.search-container input[type="text"] {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  outline: none;
+}
+.boxs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.box {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 15px rgba(186, 104, 200, 0.25);
+}
+
+.box h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #ba68c8;
+}
+
+.box img {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+}
+
+.box.dimmed {
+  opacity: 0.3;
+  filter: grayscale(70%);
+  transition: all 0.3s ease;
+}
+
+.boxs a {
+  text-decoration: none;
+}
+
+footer {
+  background: linear-gradient(to left, #ab47bc, #f06292, #f8bbd0);
+  color: white;
+  padding: 30px 20px;
+  border-radius: 30px 30px 0 0;
+  margin-top: 60px;
+  margin-bottom: -100px;
+  position: static;
+  text-align: center;
+  width: 100vw;
+}
+
+.footer-content h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #ffeef5;
+}
+
+.footer-content p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  margin-top: 25px;
+  font-size: 14px;
+  border-top: 1px solid #ffffff66;
+  padding-top: 10px;
+  color: #ffd3e0;
+}
+
+.video-container {
+  background: linear-gradient(to left, #f8bbd0, #e1bee7);
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 80px auto 60px auto;
+  text-align: center;
+}
+
+.video-container h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #6a1b9a;
+  font-weight: bold;
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border: 4px solid #fff;
+}

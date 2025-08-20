@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+font-family: 'Tajawal', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  direction: rtl;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+}
+
+header {
+  background: linear-gradient(to left, #ab47bc, #f06292, #f8bbd0);
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  color: white;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: 700;
+  font-size: 22px;
+  user-select: none;
+}
+
+.logo img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border: 3px solid white;
+  padding: 3px;
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.1);
+}
+
+.menu a {
+  text-decoration: none;
+  background: linear-gradient(to left, #ab47bc, #f06292);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(194, 24, 91, 0.4);
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.menu a:hover {
+  background-color: #6a1b9a;
+  box-shadow: 0 6px 16px rgba(255, 255, 255, 0.6);
+}
+
+.search-container {
+  background: linear-gradient(to left, #f8bbd0, #e1bee7);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+margin-top: 35px;
+margin-bottom: -10px;
+  width: 90%;
+  max-width: 600px;
+}
+
+.search-container h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #6a1b9a;
+  font-weight: bold;
+}
+
+.search-container input[type="text"] {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  outline: none;
+}
+main {
+  margin-top: 90px;
+  width: 90%;
+  max-width: 1200px;
+  padding-bottom: 40px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.specialty-card {
+  border: 2px dashed #ab47bc;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+.specialty-card:nth-of-type(1) h2 {
+  color: #4e342e;
+}
+
+.specialty-card:nth-of-type(2) h2 {
+  color: #111611;
+}
+
+.specialty-card:nth-of-type(3) h2 {
+  color: #000000;
+}
+
+.doctors-slider {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 280px;
+  height: 360px;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+}
+
+.card .overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(171, 71, 188, 0.9);
+  color: white;
+  padding: 20px 15px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.card .overlay h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card .overlay p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.card .name {
+  text-align: center;
+  font-weight: 700;
+  font-size: 18px;
+  margin-top: 10px;
+  color: #ab47bc;
+}
+
+.card .name small {
+  display: block;
+  font-size: 14px;
+  color: #6a1b9a;
+  font-weight: 600;
+}
+
+.book-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #ffffff;
+  color: #ab47bc;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #f3e5f5;
+  color: #ec407a;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.7);
+}
+
+footer {
+  width: 100%;
+  background: linear-gradient(to left, #ab47bc, #f06292, #f8bbd0);
+  color: white;
+  padding: 25px 20px;
+  border-radius: 30px 30px 0 0;
+  text-align: center;
+  font-size: 16px;
+
+  margin-top: 30px;
+}
+
+@media screen and (max-width: 992px) {
+  .doctors-slider {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .doctors-slider {
+    grid-template-columns: 1fr;
+  }
+}
